@@ -41,5 +41,6 @@ The response must be HTTP `200`, use a plain-text content type, and contain the 
 ## Status
 
 - 2026-09-07 before implementation: the production URL returned the single-page application HTML because no static `app-ads.txt` existed.
-- 2026-09-07 source implementation: the root file and documentation were added locally. Production verification remains pending until the GitHub-triggered Netlify deployment completes.
+- 2026-09-07 source implementation: commit `d755321` added the root file and documentation and was pushed to `origin/main`. The local production build and generated `dist/app-ads.txt` were verified.
+- 2026-09-07 hosting status: Netlify reports that the free team's production deploys are paused because its deploy credits for the September 1–30 billing cycle are exhausted. The live custom-domain and Netlify fallback URLs therefore still return the previous single-page application HTML at `/app-ads.txt`. Production verification remains pending until deploy credits resume or the owner deliberately changes the Netlify plan.
 - No AdMob account settings, app-store listings, DNS records, email records, or advertising campaigns were changed.
