@@ -1,0 +1,45 @@
+# AdMob app-ads.txt
+
+ClubGamerZone publishes its authorized Google advertising seller record at:
+
+```text
+https://clubgamerzone.com/app-ads.txt
+```
+
+The source file is `public/app-ads.txt`. Vite copies it to the root of `dist/` during `npm run build`, and Netlify publishes it at the root of the production domain.
+
+## Authorized seller record
+
+```text
+google.com, pub-3201044964854975, DIRECT, f08c47fec0942fa0
+```
+
+- `google.com` is the advertising system.
+- `pub-3201044964854975` is the ClubGamerZone AdMob publisher ID supplied by the owner.
+- `DIRECT` means ClubGamerZone directly controls that publisher account.
+- `f08c47fec0942fa0` is Google's certification authority ID.
+
+Do not alter the publisher ID or add another seller unless the owner confirms the record in AdMob. The developer website domain listed in Google Play and the App Store must remain `clubgamerzone.com` so the stores and AdMob resolve this exact root URL.
+
+## Validation
+
+Build locally and confirm the generated file:
+
+```powershell
+npm run build
+Get-Content .\dist\app-ads.txt
+```
+
+After Netlify deploys the production branch, verify the public response:
+
+```powershell
+curl.exe -i https://clubgamerzone.com/app-ads.txt
+```
+
+The response must be HTTP `200`, use a plain-text content type, and contain the authorized seller record rather than the website HTML. AdMob may take at least 24 hours to crawl and update its status after a correct deployment.
+
+## Status
+
+- 2026-09-07 before implementation: the production URL returned the single-page application HTML because no static `app-ads.txt` existed.
+- 2026-09-07 source implementation: the root file and documentation were added locally. Production verification remains pending until the GitHub-triggered Netlify deployment completes.
+- No AdMob account settings, app-store listings, DNS records, email records, or advertising campaigns were changed.

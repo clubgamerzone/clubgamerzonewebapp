@@ -8,6 +8,7 @@ Professional marketing site for ClubGamerZone, focused on software development, 
 - Visual design and responsive rules: `app/globals.css`
 - Browser/SEO metadata: `index.html`
 - Social sharing image: `public/og.png`
+- AdMob authorized seller declaration: `public/app-ads.txt`
 - Existing ClubGamerZone project art and logo: `public/assets/`
 - Netlify build rules and security headers: `netlify.toml`
 - React entry point: `src/main.tsx`
@@ -45,6 +46,12 @@ The intended workflow is Netlify continuous deployment from the GitHub repositor
 `https://github.com/clubgamerzone/clubgamerzonewebapp`
 
 Once connected, each push to the production branch triggers a new deployment. The marketing pages need no database; the AI assistant requires the server-side secret described below.
+
+## AdMob app authorization
+
+The root-level `https://clubgamerzone.com/app-ads.txt` file authorizes ClubGamerZone's Google AdMob publisher account for the apps whose store listings use this developer website. Its source is `public/app-ads.txt`, which Vite copies unchanged to `dist/app-ads.txt` during the production build.
+
+See `docs/APP_ADS.md` for the seller record, validation commands, production status and the boundary around app-store, DNS and AdMob account changes.
 
 ## Customer AI assistant
 
