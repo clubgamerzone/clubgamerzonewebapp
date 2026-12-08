@@ -13,8 +13,8 @@
 
 Configure these values only in the ClubGamerZone Netlify environment:
 
-- `SIGNALDESK_INTAKE_URL=https://signaldeskcrm.netlify.app/api/public-lead-intake`
-- `SIGNALDESK_INTAKE_TOKEN=<same generated secret configured in SignalDesk>`
+- `SIGNALDESK_INTAKE_URL`: the private SignalDesk ingestion endpoint configured in Netlify; never place its value in Git.
+- `SIGNALDESK_INTAKE_TOKEN`: the shared server-only authentication token configured in Netlify; never place its value in Git.
 
 The SignalDesk environment requires the same `SIGNALDESK_INTAKE_TOKEN`, plus its existing `SUPABASE_URL` and a server-only `SUPABASE_SERVICE_ROLE_KEY`.
 
