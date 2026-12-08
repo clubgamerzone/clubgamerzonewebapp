@@ -7,6 +7,7 @@ Professional marketing site for ClubGamerZone, focused on software development, 
 - Page content and sections: `app/page.tsx`
 - Visual design and responsive rules: `app/globals.css`
 - Browser/SEO metadata: `index.html`
+- Official square browser/search icon: `public/favicon.png` (owner-provided ClubGamerZone logo)
 - Social sharing image: `public/og.png`
 - AdMob authorized seller declaration: `public/app-ads.txt`
 - Existing ClubGamerZone project art and logo: `public/assets/`

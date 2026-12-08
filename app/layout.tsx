@@ -16,6 +16,10 @@ export const metadata: Metadata = {
   title: 'ClubGamerZone | Software, AI & Interactive Products',
   description: 'ClubGamerZone designs and builds web, mobile, AI, cloud and interactive products for ambitious teams.',
   keywords: ['software development', 'AI integration', 'web development', 'mobile apps', 'game development', 'Barranquilla'],
+  icons: {
+    icon: [{ url: '/favicon.png', type: 'image/png', sizes: '512x512' }],
+    apple: [{ url: '/favicon.png', type: 'image/png' }],
+  },
   openGraph: {
     title: 'ClubGamerZone | Software, AI & Interactive Products',
     description: 'We turn ambitious ideas into working products.',
